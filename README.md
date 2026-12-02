@@ -85,11 +85,6 @@ Estou aberto a conversas, estágios e oportunidades de aprendizado na área de d
 
 <div align="center">
 
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gabrielmoreiravilela&theme=tokyonight" alt="Estatísticas do GitHub" />&nbsp;
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gabrielmoreiravilela&theme=tokyonight" alt="Linguagens mais usadas" />
-
-<br>
-
 <img src="https://streak-stats.demolab.com/?user=gabrielmoreiravilela&hide_border=true&background=0d1117&ring=522799&fire=7c4dff&currStreakLabel=9d72ff&currStreakNum=e6edf3&sideNums=e6edf3&sideLabels=c9d1d9&dates=8b949e" alt="GitHub Streak" />
 
 <br>
