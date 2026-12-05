@@ -86,7 +86,7 @@ Estou aberto a conversas, estágios e oportunidades de aprendizado na área de d
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=gabrielmoreiravilela&timezone=America%2FSao_Paulo&hide_border=true&background=0d1117&ring=522799&fire=7c4dff&currStreakLabel=9d72ff&currStreakNum=e6edf3&sideNums=e6edf3&sideLabels=c9d1d9&dates=8b949e&v=2" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com/?user=gabrielmoreiravilela&timezone=America%2FSao_Paulo&hide_border=true&background=0d1117&ring=522799&fire=7c4dff&currStreakLabel=9d72ff&currStreakNum=e6edf3&sideNums=e6edf3&sideLabels=c9d1d9&dates=8b949e&v=3" alt="GitHub Streak" />
 
 <br>
 
